@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروع DevOps  \ الاحترافي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #0f172a;
+            --accent: #38bdf8;
+            --text: #f8fafc;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+        body { background-color: var(--secondary); color: var(--text); overflow-x: hidden; }
+
+        /* خلفية متحركة */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(45deg, #0f172a 0%, #1e293b 100%);
+            position: relative;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 300px; height: 300px;
+            background: var(--primary);
+            filter: blur(150px);
+            opacity: 0.3;
+            z-index: 0;
+        }
+
+        h1 { font-size: 4rem; margin-bottom: 20px; z-index: 1; background: linear-gradient(to right, #fff, var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        p { font-size: 1.2rem; max-width: 600px; line-height: 1.6; color: #94a3b8; z-index: 1; }
+
+        .btn-group { margin-top: 30px; z-index: 1; }
+
+        .btn {
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .btn-primary { background: var(--primary); color: white; border: 2px solid var(--primary); }
+        .btn-primary:hover { background: transparent; box-shadow: 0 0 20px var(--primary); }
+
+        /* قسم المميزات */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 100px 10%;
+            background: white;
+            color: var(--secondary);
+        }
+
+        .card {
+            padding: 40px;
+            border-radius: 20px;
+            background: #f1f5f9;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+
+        .card i { font-size: 3rem; color: var(--primary); margin-bottom: 20px; }
+
+        footer { padding: 50px; text-align: center; background: #0f172a; color: #64748b; border-top: 1px solid #1e293b; }
+
+        @media (max-width: 768px) { h1 { font-size: 2.5rem; } }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <i class="fas fa-cloud-upload-alt" style="font-size: 5rem; color: var(--accent); margin-bottom: 20px; z-index: 1;"></i>
+        <h1>مستقبل السحاب والـ DevOps</h1>
+        <p>Git و GitHub. نحن هنا لنتعلم كيفية بناء بيئات برمجية مستقرة وسريعة.</p>
+        <div class="btn-group">
+            <a href="#" class="btn btn-primary" onclick="launchAction()">ابدأ التجربة الآن</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="card">
+            <i class="fab fa-git-alt"></i>
+            <h3>إدارة الإصدارات</h3>
+            <p>تتبع التغييرات في الكود بدقة عالية باستخدام Git.</p>
+        </div>
+        <div class="card">
+            <i class="fab fa-github"></i>
+            <h3>التعاون السحابي</h3>
+            <p>مشاركة المشاريع مع المطورين حول العالم عبر GitHub.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-infinity"></i>
+            <h3>التكامل المستمر</h3>
+            <p>أتمتة عمليات الفحص والنشر لضمان جودة الكود.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>تم التصميم لأغراض التدريب على ملف Cloud Computing 6</p>
+        
+    </footer>
+
+    <script>
+        function launchAction() {
+            alert("🚀 مبروك! الموقع يعمل بكفاءة.\nالآن قم بفتح Git Bash واتبع خطوات الملف (add, commit, push) لرفعه!");
+        }
+    </script>
+</body>
+</html>
